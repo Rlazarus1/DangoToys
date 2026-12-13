@@ -48,6 +48,10 @@ node server.js         # runs on http://localhost:5000
 
 Then open `index.html` in your browser (or serve the folder with any static server, e.g. VS Code Live Server).
 
+## Demo-only credentials
+
+The admin login in `script.js` (`admin` / `admin123`) is a hardcoded check in the browser, there only so the admin panel can be demoed locally. It isn't a real credential and shouldn't be used in production. A real deployment would check admin logins on the server and store passwords hashed (for example with bcrypt).
+
 ## Known limitations
 
 This was a learning project, so a few things aren't production-ready:
