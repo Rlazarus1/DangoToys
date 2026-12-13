@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Customer Dashboard | ToyRent</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#e6f7e5] min-h-screen">
+<!-- Header -->
+<header class="bg-white shadow p-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+<h1 class="text-xl font-bold text-green-600">DangoToys Dashboard</h1>
+<div class="relative ml-auto">
+  <nav class="flex gap-4 flex-wrap justify-center">
+    <a class="text-gray-700 hover:text-green-600" href="wishlist.html">Wishlist</a>
+  <a class="text-gray-700 hover:text-green-600" href="homepage.html">Home</a>
+  <a class="text-gray-700 hover:text-green-600" href="\index.html">Catalog</a>
+  
+  <button id="profile-btn" class="rounded-full w-10 h-10 bg-green-500 text-white text-lg font-bold">👤</button>
+  <div id="profile-menu" class="absolute right-0 mt-2 bg-white shadow-md rounded-md py-2 px-4 hidden z-[9999]">
+    <a href="./customer.html" class="block mb-2">Dashboard</a>
+    <button id="logout-btn" class="text-red-600 hover:underline">Logout</button>
+  </div>
+</div>
+</header>
+<!-- Main Dashboard -->
+<main class="p-6 space-y-6 max-w-6xl mx-auto">
+<!-- Welcome -->
+<section class="bg-white p-4 rounded shadow">
+<h2 class="text-lg font-semibold text-gray-700">Welcome, John Doe 👋</h2>
+<p class="text-sm text-gray-500 mt-1">Here's an overview of your rentals.</p>
+</section>
+<!-- Current Rentals -->
+<section class="bg-white p-4 rounded shadow">
+<h3 class="text-lg font-semibold mb-4 text-blue-600">Current Rentals</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<div class="border rounded p-4">
+<h4 class="font-semibold">Lego Set</h4>
+<p class="text-sm text-gray-600">Rented on: Apr 1, 2025</p>
+<p class="text-sm text-gray-600">Due: Apr 8, 2025</p>
+<button class="return-btn mt-2 text-sm text-white px-3 py-1 rounded bg-green-500 hover:bg-green-600">Return Toy</button>
+</div>
+<div class="border rounded p-4">
+<h4 class="font-semibold">Play Tent</h4>
+<p class="text-sm text-gray-600">Rented on: Mar 29, 2025</p>
+<p class="text-sm text-gray-600">Due: Apr 5, 2025</p>
+<button class="return-btn mt-2 text-sm text-white px-3 py-1 rounded bg-green-500 hover:bg-green-600">Return Toy</button>
+</div>
+</div>
+</section>
+<!-- Rental History -->
+<section class="bg-white p-4 rounded shadow">
+<h3 class="text-lg font-semibold mb-4 text-blue-600">Rental History</h3>
+<ul class="space-y-2 text-sm text-gray-700">
+<li class="border-b pb-2">Remote Car - Rented: Mar 15 - Returned: Mar 22</li>
+<li class="border-b pb-2">Puzzle Set - Rented: Feb 5 - Returned: Feb 12</li>
+</ul>
+</section>
+<!-- Profile Section -->
+<section class="bg-white p-4 rounded shadow">
+<h3 class="text-lg font-semibold mb-4 text-blue-600">Profile Info</h3>
+<p class="text-sm text-gray-700">Name: John Doe</p>
+<p class="text-sm text-gray-700">Email: john@example.com</p>
+<button class="mt-3 bg-gray-700 text-white px-4 py-1 rounded hover:bg-gray-800">Edit Profile</button>
+</section>
+
+<section class="bg-white p-4 rounded shadow">
+<h3 class="text-lg font-semibold mb-4 text-green-600">Recommended Toys</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<div class="border rounded p-4 shadow hover:shadow-md transition">
+<h4 class="font-semibold">Stuffed Bunny</h4>
+<p class="text-sm text-gray-600">Soft &amp; cuddly for nap time adventures.</p>
+</div>
+<div class="border rounded p-4 shadow hover:shadow-md transition">
+<h4 class="font-semibold">Coloring Set</h4>
+<p class="text-sm text-gray-600">Unleash your inner Picasso.</p>
+</div>
+<div class="border rounded p-4 shadow hover:shadow-md transition">
+<h4 class="font-semibold">Mini Puzzle</h4>
+<p class="text-sm text-gray-600">Perfect for on-the-go play.</p>
+</div>
+</div>
+</section>
+</main>
+<script src="../script.js"></script>
+<script src="../profile-logout.js"></script>
+
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    const user = localStorage.getItem("loggedInUser");
+    const loginBtn = document.getElementById("login-btn");
+    const profileContainer = document.getElementById("profile-container");
+    if (user && profileContainer && loginBtn) {
+      profileContainer.classList.remove("hidden");
+      loginBtn.classList.add("hidden");
+    }
+    const profileBtn = document.getElementById("profile-btn");
+    const profileMenu = document.getElementById("profile-menu");
+    if (profileBtn && profileMenu) {
+      profileBtn.addEventListener("click", () => {
+        profileMenu.classList.toggle("hidden");
+      });
+    }
+    const logoutBtn = document.getElementById("logout-btn");
+    if (logoutBtn) {
+      logoutBtn.addEventListener("click", () => {
+        localStorage.removeItem("loggedInUser");
+        window.location.href = "./login.html";
+      });
+    }
+  });
+</script>
+
+
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    const user = localStorage.getItem("loggedInUser");
+    const loginBtn = document.getElementById("login-btn");
+    const profileContainer = document.getElementById("profile-container");
+    if (user && profileContainer && loginBtn) {
+      profileContainer.classList.remove("hidden");
+      loginBtn.classList.add("hidden");
+    }
+
+    const profileBtn = document.getElementById("profile-btn");
+    const profileMenu = document.getElementById("profile-menu");
+    if (profileBtn && profileMenu) {
+      profileBtn.onclick = () => {
+        profileMenu.classList.toggle("hidden");
+      };
+    }
+
+    const logoutBtn = document.getElementById("logout-btn");
+    if (logoutBtn) {
+      logoutBtn.addEventListener("click", () => {
+        localStorage.removeItem("loggedInUser");
+        window.location.href = "./login.html";
+      });
+    }
+  });
+</script>
+
+</body>

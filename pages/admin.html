@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard | ToyRent</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#e6f7e5] min-h-screen">
+<!-- Header -->
+<header class="bg-white shadow p-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+<h1 class="text-xl font-bold text-green-600">DangoToys Admin Panel</h1>
+<button class="bg-red-500 text-white px-4 py-1 rounded hover:bg-red-600" id="admin-logout-btn">Logout</button>
+</header>
+<!-- Dashboard Content -->
+<main class="p-6 space-y-6 max-w-7xl mx-auto">
+<!-- Stats Cards -->
+<section class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="bg-white p-4 rounded shadow text-center">
+<h2 class="text-sm text-gray-500">Users</h2>
+<p class="text-2xl font-bold text-blue-600">124</p>
+</div>
+<div class="bg-white p-4 rounded shadow text-center">
+<h2 class="text-sm text-gray-500">Toys</h2>
+<p class="text-2xl font-bold text-blue-600">67</p>
+</div>
+<div class="bg-white p-4 rounded shadow text-center">
+<h2 class="text-sm text-gray-500">Rentals</h2>
+<p class="text-2xl font-bold text-blue-600">92</p>
+</div>
+<div class="bg-white p-4 rounded shadow text-center">
+<h2 class="text-sm text-gray-500">Payments</h2>
+<p class="text-2xl font-bold text-blue-600">₹38,400</p>
+</div>
+</section>
+<!-- Manage Toys -->
+<section class="bg-white p-4 rounded shadow relative overflow-x-auto">
+<h3 class="text-lg font-semibold text-blue-600 mb-4">Manage Toys</h3>
+<button class="mb-4 bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700" id="add-toy-btn">+ Add New Toy</button>
+<table class="w-full text-sm text-left">
+<thead class="text-gray-600 border-b">
+<tr>
+<th class="py-2">Toy Name</th>
+<th>Category</th>
+<th>Price</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="toy-table-body">
+<!-- JS will fill rows here -->
+</tbody>
+</table>
+</section>
+<!-- Manage Users -->
+<section class="bg-white p-4 rounded shadow">
+<h3 class="text-lg font-semibold text-blue-600 mb-4">Manage Users</h3>
+<ul class="space-y-2 text-sm text-gray-800">
+<li class="border-b pb-2">John Doe - john@example.com</li>
+<li class="border-b pb-2">Jane Smith - jane@domain.com</li>
+</ul>
+</section>
+<!-- View Rentals -->
+<section class="bg-white p-4 rounded shadow">
+<h3 class="text-lg font-semibold text-blue-600 mb-4">Rental Records</h3>
+<ul class="space-y-2 text-sm text-gray-800">
+<li class="border-b pb-2">Remote Car - Rented by John - Apr 1 → Apr 8</li>
+<li class="border-b pb-2">Puzzle Set - Rented by Jane - Mar 20 → Mar 27</li>
+</ul>
+</section>
+<!-- Payment Summary -->
+<section class="bg-white p-4 rounded shadow">
+<h3 class="text-lg font-semibold text-blue-600 mb-4">Recent Payments</h3>
+<ul class="space-y-2 text-sm text-gray-800">
+<li class="border-b pb-2">₹249 from John - Apr 1</li>
+<li class="border-b pb-2">₹149 from Jane - Mar 20</li>
+</ul>
+</section>
+</main>
+<!-- Add/Edit Modal -->
+<div class="fixed inset-0 bg-black bg-opacity-40 flex items-center justify-center hidden" id="toy-modal">
+<div class="bg-white rounded-lg p-6 w-full max-w-md shadow-lg mx-4">
+<h2 class="text-lg font-bold mb-4 text-blue-600" id="modal-title">Add Toy</h2>
+<form class="space-y-4" id="toy-form">
+<input id="edit-index" type="hidden" value=""/>
+<div>
+<label class="block text-gray-700">Toy Name</label>
+<input class="w-full px-4 py-2 border rounded" id="toy-name" required="" type="text"/>
+</div>
+<div>
+<label class="block text-gray-700">Category</label>
+<input class="w-full px-4 py-2 border rounded" id="toy-category" required="" type="text"/>
+</div>
+<div>
+<label class="block text-gray-700">Image URL</label>
+<input class="w-full px-4 py-2 border rounded mb-2" id="toy-image" placeholder="Enter Image URL" type="text"/>
+</div>
+<div>
+<label class="block text-gray-700">Upload Image File</label>
+<input accept="image/*" class="w-full px-4 py-2 border rounded" id="toy-image-file" type="file"/>
+</div>
+<div>
+<label class="block text-gray-700">Price (₹)</label>
+<input class="w-full px-4 py-2 border rounded" id="toy-price" required="" type="number"/>
+</div>
+<div class="flex justify-end space-x-2">
+<button class="px-4 py-2 bg-gray-500 text-white rounded hover:bg-gray-600" id="cancel-btn" type="button">Cancel</button>
+<button class="px-4 py-2 bg-blue-600 text-white rounded hover:bg-blue-700" type="submit">Save</button>
+</div>
+</form>
+</div>
+</div>
+<script src="../script.js"></script>
+
+<section class="bg-green-100 py-10 text-center rounded-xl mx-6 mt-10">
+<h2 class="text-2xl font-semibold mb-2 text-green-700">Still can't find what you're looking for?</h2>
+<p class="text-gray-700">New Dangos join our shelves all the time. Check back later or reach out!</p>
+</section>
+</body>
+</html>

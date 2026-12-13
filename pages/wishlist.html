@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wishlist | ToyRent</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#e6f7e5] text-gray-800 min-h-screen">
+<!-- Header -->
+<header class="bg-white shadow sticky top-0 z-10">
+<div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+<h1 class="text-2xl font-bold text-green-600">My Wishlist</h1>
+<a class="text-sm bg-gray-700 text-white px-4 py-2 rounded hover:bg-gray-800" href="./customer.html">Back to Dashboard</a>
+</div>
+</header>
+<!-- Wishlist Content -->
+<main class="max-w-6xl mx-auto px-4 py-6">
+<!-- Wishlist Items Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6" id="wishlist-container">
+<!-- JS will render wishlist items here -->
+</div>
+<!-- Empty Message -->
+<div class="text-center text-gray-500 mt-10 hidden" id="empty-msg">
+<p>Your wishlist is empty. Add some toys!</p>
+</div>
+</main>
+<script src="../script.js"></script>
+
+<section class="bg-green-100 py-10 text-center rounded-xl mx-6 mt-10">
+<h2 class="text-2xl font-semibold mb-2 text-green-700">Still can't find what you're looking for?</h2>
+<p class="text-gray-700">New Dangos join our shelves all the time. Check back later or reach out!</p>
+</section>
+<footer class="bg-gray-100 py-12 text-sm text-gray-700">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-10">
+<div>
+<h3 class="text-2xl font-bold text-orange-500 mb-2">DangoToys</h3>
+<p>There are many variations of passages of Lorem Ipsum, but the majority have suffered alteration in some form.</p>
+<div class="flex mt-3 space-x-4 text-xl">
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+</div>
+</div>
+<div>
+<h4 class="font-semibold mb-2">Services</h4>
+<ul>
+<li><a href="#">Company Review</a></li>
+<li><a href="#">Accounts Review</a></li>
+<li><a href="#">HR Consulting</a></li>
+<li><a href="#">SEO Optimisation</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-2">Company</h4>
+<ul>
+<li><a href="#">About</a></li>
+<li><a href="#">Meet the Team</a></li>
+<li><a href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-2">Legal</h4>
+<ul>
+<li><a href="#">Accessibility</a></li>
+<li><a href="#">Returns Policy</a></li>
+<li><a href="#">Refund Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="text-center mt-8 text-gray-500">© 2025 DangoToys. All rights reserved.</div>
+</footer>
+</body>
+</html>

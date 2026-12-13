@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<link href="../assets/images/dango-favicon.svg" rel="icon" type="image/svg+xml"/>
+<style>
+    .dango-corner {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      width: 110px;
+      height: auto;
+      animation: bounce 2s infinite;
+      z-index: 9999;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+  </style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Welcome to ToyRent</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+      .dango-corner {
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        width: 110px;
+        height: auto;
+        animation: bounce 2s infinite;
+        z-index: 9999;
+      }
+      @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+      }
+    </style>
+</head>
+<body class="bg-[#e6f7e5] text-gray-800 relative">
+
+
+
+<img alt="Dango" class="dango-corner" src="../assets/images/dango-corner.png"/>
+
+<!-- Navbar -->
+<nav class="relative w-full bg-white shadow-sm py-4 px-6 flex justify-center gap-10 items-center text-sm font-medium">
+  <div class="flex gap-10">
+    <a href="./homepage.html" class="text-green-600 font-bold border-b-2 border-green-600">Home</a>
+    <a href="../index.html" class="text-gray-600 hover:text-green-600">Catalogue</a>
+  </div>
+  <div class="flex items-center gap-3">
+    <a href="login.html" id="login-btn" class="bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600 transition">Login</a>
+    <div id="profile-container" class="relative hidden">
+      <button id="profile-btn" class="rounded-full w-10 h-10 bg-green-500 text-white text-lg font-bold">👤</button>
+      <div id="profile-menu" class="absolute right-0 mt-2 bg-white shadow-md rounded-md py-2 px-4 hidden z-[9999]">
+        <a href="./customer.html" class="block mb-2">Dashboard</a>
+        <button id="logout-btn" class="text-red-600 hover:underline">Logout</button>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- Hero Section -->
+<section class="bg-[#ffeef2] px-6 py-16 flex flex-col md:flex-row items-center justify-between max-w-7xl mx-auto shadow-md rounded-lg">
+<!-- Text Column -->
+<div class="md:w-1/2 text-center md:text-left">
+<h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 leading-tight mb-4">
+      Welcome to <span class="text-green-500">DangoToys</span>
+</h1>
+<p class="text-lg text-gray-700 mb-6">
+      We deliver boxes of fantastic toys straight to your doors..
+    </p>
+<a class="inline-flex items-center text-white bg-green-400 px-6 py-3 rounded-full font-semibold hover:bg-green-500 transition" href="../index.html">
+      Get your toys <span class="ml-2 text-xl">→</span>
+</a>
+</div>
+<!-- Dango Image Column -->
+<div class="md:w-1/2 mt-10 md:mt-0">
+<img alt="Dango Hero" class="w-full max-w-md mx-auto rounded-lg shadow-md" src="../assets/images/dango-hero.png"/>
+</div>
+</section>
+<!-- Featured Toys -->
+<section class="max-w-6xl mx-auto py-12 px-4">
+<h2 class="text-3xl font-extrabold text-center text-green-600 mb-10 tracking-wide">Featured Toys</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+<div class="bg-white rounded-2xl shadow-md p-6 text-center transform transition hover:-translate-y-2 hover:shadow-xl border border-green-100">
+<img alt="Toy 1" class="mx-auto h-40 object-cover rounded mb-4" src="https://placehold.co/150x150"/>
+<h3 class="font-semibold text-lg">Lego Super Pack</h3>
+<p class="text-sm text-gray-600">Only ₹249 / week</p>
+</div>
+<div class="bg-white rounded-2xl shadow-md p-6 text-center transform transition hover:-translate-y-2 hover:shadow-xl border border-green-100">
+<img alt="Toy 2" class="mx-auto h-40 object-cover rounded mb-4" src="https://placehold.co/150x150"/>
+<h3 class="font-semibold text-lg">Remote Control Car</h3>
+<p class="text-sm text-gray-600">Only ₹199 / week</p>
+</div>
+<div class="bg-white rounded-2xl shadow-md p-6 text-center transform transition hover:-translate-y-2 hover:shadow-xl border border-green-100">
+<img alt="Toy 3" class="mx-auto h-40 object-cover rounded mb-4" src="https://placehold.co/150x150"/>
+<h3 class="font-semibold text-lg">Learning Tablet</h3>
+<p class="text-sm text-gray-600">Only ₹299 / week</p>
+</div>
+</div>
+</section>
+<!-- Promo Banner -->
+
+<!-- Footer -->
+<footer class="text-center py-6 text-sm text-gray-500">
+    © 2025 DangoToys. All rights reserved.
+  </footer>
+
+<section class="bg-white py-16 text-center">
+<h2 class="text-3xl font-extrabold text-orange-500 mb-10">HOW TO BUY?</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-4 md:px-16">
+<div>
+<img alt="Choose" class="mx-auto rounded-lg shadow-md mb-4" src="../assets/images/choose.jpg"/>
+<h3 class="text-xl font-semibold text-gray-800">Choose a Toy</h3>
+<p class="text-gray-500">Pick from over 500 of the latest must haves</p>
+</div>
+<div>
+<img alt="Play" class="mx-auto rounded-lg shadow-md mb-4" src="../assets/images/play.jpg"/>
+<h3 class="text-xl font-semibold text-gray-800">Make Play</h3>
+<p class="text-gray-500">Kids build confidence &amp; spark imagination</p>
+</div>
+<div>
+<img alt="Swap" class="mx-auto rounded-lg shadow-md mb-4" src="../assets/images/swap.jpg"/>
+<h3 class="text-xl font-semibold text-gray-800">Swap Toys</h3>
+<p class="text-gray-500">Return any unloved toys for something else</p>
+</div>
+</div>
+</section>
+<script src="../profile-logout.js"></script>
+
+<footer class="bg-gray-100 py-12 text-sm text-gray-700">
+<div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-10">
+<div>
+<h3 class="text-2xl font-bold text-orange-500 mb-2">DangoToys</h3>
+<p>There are many variations of passages of Lorem Ipsum, but the majority have suffered alteration in some form.</p>
+<div class="flex mt-3 space-x-4 text-xl">
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+</div>
+</div>
+<div>
+<h4 class="font-semibold mb-2">Services</h4>
+<ul>
+<li><a href="#">Company Review</a></li>
+<li><a href="#">Accounts Review</a></li>
+<li><a href="#">HR Consulting</a></li>
+<li><a href="#">SEO Optimisation</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-2">Company</h4>
+<ul>
+<li><a href="#">About</a></li>
+<li><a href="#">Meet the Team</a></li>
+<li><a href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-semibold mb-2">Legal</h4>
+<ul>
+<li><a href="#">Accessibility</a></li>
+<li><a href="#">Returns Policy</a></li>
+<li><a href="#">Refund Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="text-center mt-8 text-gray-500">© 2025 DangoToys. All rights reserved.</div>
+</footer>
+
+
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    const user = localStorage.getItem("loggedInUser");
+    const loginBtn = document.getElementById("login-btn");
+    const profileContainer = document.getElementById("profile-container");
+    const profileBtn = document.getElementById("profile-btn");
+    const profileMenu = document.getElementById("profile-menu");
+    const logoutBtn = document.getElementById("logout-btn");
+
+    if (user) {
+      if (profileContainer) profileContainer.classList.remove("hidden");
+      if (loginBtn) loginBtn.classList.add("hidden");
+    }
+
+    if (profileBtn && profileMenu) {
+      profileBtn.addEventListener("click", () => {
+        profileMenu.classList.toggle("hidden");
+      });
+    }
+
+    if (logoutBtn) {
+      logoutBtn.addEventListener("click", () => {
+        localStorage.removeItem("loggedInUser");
+        window.location.href = "./login.html";
+      });
+    }
+  });
+</script>
+
+
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    const user = localStorage.getItem("loggedInUser");
+    const loginBtn = document.getElementById("login-btn");
+    const profileContainer = document.getElementById("profile-container");
+    const profileBtn = document.getElementById("profile-btn");
+    const profileMenu = document.getElementById("profile-menu");
+    const logoutBtn = document.getElementById("logout-btn");
+
+    if (user) {
+      if (profileContainer) profileContainer.classList.remove("hidden");
+      if (loginBtn) loginBtn.classList.add("hidden");
+    }
+
+    if (profileBtn && profileMenu) {
+      profileBtn.addEventListener("click", () => {
+        profileMenu.classList.toggle("hidden");
+      });
+    }
+
+    if (logoutBtn) {
+      logoutBtn.addEventListener("click", () => {
+        localStorage.removeItem("loggedInUser");
+        window.location.href = "./login.html";
+      });
+    }
+  });
+</script>
+
+</body>
