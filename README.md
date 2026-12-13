@@ -59,3 +59,7 @@ This was a learning project, so a few things aren't production-ready:
 - Passwords are stored in plain text (no hashing yet).
 - The admin login is a hardcoded demo check in the frontend.
 - The wishlist API keeps data in memory, so it resets when the server restarts.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
